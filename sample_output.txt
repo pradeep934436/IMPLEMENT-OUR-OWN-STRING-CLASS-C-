@@ -1,0 +1,26 @@
+enter 4th string
+vector
+s1 : hello world
+s2 : hello world
+s3 : hello worldhello world
+s4 : vector
+s1 and s2 both are equal
+s2 and s3 both are not equal
+s3 greater then s2
+s1 less then s3
+s1 greaterthen are equalto s2
+s1 lessthen are equalto s3
+strcpy(s2,s3) : hello worldhello world
+strrcpy(s2,s3,5) : hello worldhello world
+strcmp(s2,s3) : 0
+strncmp(s2,s3,5) : 0
+strcat(s4,s1) : vectorhello world
+strncat(s4,s1,5) : vectorhello worldhello
+strrev(s3) : dlrow olleh dlrow olleh
+strupr(s2) : HELLO WORLDHELLO WORLD
+strlwr(s2) : hello worldhello world
+strchr(s1,'l') : llo world
+strrchr(s1,'o') : orld
+strstr(s1,'wor') : world
+strlen(s3) : 23
+char access using subscript s1 :  Hello World
